@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "167246275143",
+    "project_id": "apa003-palm-reader",
+    "storage_bucket": "apa003-palm-reader.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167246275143:android:bc922190bbb447f931c762",
+        "android_client_info": {
+          "package_name": "com.fortunereader.horoscope.palmreader"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2PcQceoe_XhYVqDJHUrbONv4tMk5GYvU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167246275143:android:0ba898e83250207231c762",
+        "android_client_info": {
+          "package_name": "com.horoscope.palmreader"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2PcQceoe_XhYVqDJHUrbONv4tMk5GYvU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
